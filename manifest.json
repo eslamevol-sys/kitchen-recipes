@@ -1,18 +1,15 @@
 {
   "name": "ريسبي المطبخ",
   "short_name": "الريسبي",
-  "description": "إدارة ريسبي المطعم بالجرام والكيلو ومضاعفة كميات التحضير",
   "start_url": "./index.html",
   "display": "standalone",
   "background_color": "#0f172a",
   "theme_color": "#10b981",
-  "lang": "ar",
-  "dir": "rtl",
   "icons": [
     {
-      "src": "icon.png",
+      "src": "images (4).jpeg",
       "sizes": "512x512",
-      "type": "image/png"
+      "type": "image/jpeg"
     }
   ]
 }
